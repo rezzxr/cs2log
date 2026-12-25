@@ -1,0 +1,94 @@
+{
+  "_comment": "Пример демо-разбора для `cs_grind_os demo import samples/demo_mirage.json --player example_player`. Схема cs_grind_os.demo.v1: тики считаются от начала раунда, tick_rate = 64. Ожидаемый результат: 2 тика для потерянных раундов (1 и 4) и 3 тика с флагом --all-rounds.",
+  "schema": "cs_grind_os.demo.v1",
+  "match_ref": "1-sample-0001",
+  "map": "de_mirage",
+  "player": "example_player",
+  "tick_rate": 64,
+  "rounds": [
+    { "round": 1, "winner": "CT", "player_side": "T", "reason": "elimination" },
+    { "round": 2, "winner": "T", "player_side": "T", "reason": "bomb_exploded" },
+    { "round": 3, "winner": "CT", "player_side": "CT", "reason": "time_expired" },
+    { "round": 4, "winner": "T", "player_side": "CT", "reason": "bomb_exploded" }
+  ],
+  "events": [
+    {
+      "round": 1,
+      "tick": 200,
+      "type": "kill",
+      "attacker": "example_player",
+      "victim": "enemy_beta",
+      "weapon": "AK-47",
+      "damage": 108,
+      "position": [512.5, -128.0, 64.0]
+    },
+    {
+      "round": 1,
+      "tick": 640,
+      "type": "death",
+      "attacker": "enemy_alpha",
+      "victim": "example_player",
+      "weapon": "AK-47",
+      "damage": 100,
+      "seconds_into_round": 10.0,
+      "position": [-310.0, 240.5, 64.0]
+    },
+    {
+      "round": 2,
+      "tick": 192,
+      "type": "kill",
+      "attacker": "example_player",
+      "victim": "enemy_gamma",
+      "weapon": "AK-47",
+      "damage": 104
+    },
+    {
+      "round": 2,
+      "tick": 512,
+      "type": "death",
+      "attacker": "enemy_beta",
+      "victim": "example_player",
+      "weapon": "M4A1-S",
+      "damage": 100,
+      "seconds_into_round": 8.0
+    },
+    {
+      "round": 2,
+      "tick": 576,
+      "type": "kill",
+      "attacker": "teammate_bob",
+      "victim": "enemy_beta",
+      "weapon": "AK-47",
+      "damage": 100
+    },
+    {
+      "round": 3,
+      "tick": 448,
+      "type": "death",
+      "attacker": "enemy_delta",
+      "victim": "example_player",
+      "weapon": "AWP",
+      "damage": 100,
+      "seconds_into_round": 7.0
+    },
+    {
+      "round": 4,
+      "tick": 1000,
+      "type": "death",
+      "attacker": "enemy_gamma",
+      "victim": "example_player",
+      "weapon": "AWP",
+      "damage": 100,
+      "seconds_into_round": 15.6
+    },
+    {
+      "round": 4,
+      "tick": 1100,
+      "type": "kill",
+      "attacker": "teammate_bob",
+      "victim": "enemy_omega",
+      "weapon": "M4A4",
+      "damage": 100
+    }
+  ]
+}

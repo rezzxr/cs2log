@@ -1,0 +1,114 @@
+{
+  "_comment": "Пример офлайн-выгрузки FACEIT (формат cs_grind_os). Импорт: cs_grind_os import faceit samples/faceit_export.json. Можно также сохранить ответ open.faceit.com/data/v4/players/<id>/history и /matches/<id>/stats — парсер сам найдёт объекты матчей.",
+  "schema": "cs_grind_os.faceit.v1",
+  "player": {
+    "nickname": "example_player",
+    "player_id": "0f0f0f0f-1111-2222-3333-444444444444"
+  },
+  "items": [
+    {
+      "match_id": "1-sample-0001",
+      "started_at": "2026-01-10T14:30:00Z",
+      "finished_at": "2026-01-10T15:15:00Z",
+      "map": "de_mirage",
+      "side_start": "T",
+      "score": "13:9",
+      "result": "win",
+      "kills": 24,
+      "deaths": 17,
+      "assists": 5,
+      "damage": 1980,
+      "rounds": 22,
+      "headshots": 11,
+      "multi_2k": 3,
+      "multi_3k": 1,
+      "multi_4k": 0,
+      "multi_5k": 0,
+      "entry": {
+        "t": { "attempts": 5, "kills": 3, "first_deaths": 2, "trades": 1 },
+        "ct": { "attempts": 4, "kills": 2, "first_deaths": 2, "trades": 2 }
+      },
+      "elo_before": 2001,
+      "elo_after": 2026,
+      "state": "focused"
+    },
+    {
+      "match_id": "1-sample-0002",
+      "started_at": "2026-01-10T15:50:00Z",
+      "finished_at": "2026-01-10T16:35:00Z",
+      "map": "de_ancient",
+      "side_start": "CT",
+      "score": "9:13",
+      "result": "loss",
+      "kills": 15,
+      "deaths": 20,
+      "assists": 4,
+      "damage": 1490,
+      "rounds": 22,
+      "headshots": 6,
+      "multi_2k": 1,
+      "multi_3k": 0,
+      "multi_4k": 0,
+      "multi_5k": 0,
+      "entry": {
+        "t": { "attempts": 3, "kills": 1, "first_deaths": 2, "trades": 0 },
+        "ct": { "attempts": 5, "kills": 2, "first_deaths": 3, "trades": 1 }
+      },
+      "elo_before": 2026,
+      "elo_after": 2003,
+      "state": "autopilot"
+    },
+    {
+      "match_id": "1-sample-0003",
+      "started_at": "2026-01-10T17:10:00Z",
+      "finished_at": "2026-01-10T17:55:00Z",
+      "map": "de_anubis",
+      "side_start": "T",
+      "score": "13:11",
+      "result": "win",
+      "kills": 21,
+      "deaths": 18,
+      "assists": 3,
+      "damage": 1740,
+      "rounds": 24,
+      "headshots": 10,
+      "multi_2k": 2,
+      "multi_3k": 1,
+      "multi_4k": 0,
+      "multi_5k": 0,
+      "entry": {
+        "t": { "attempts": 6, "kills": 4, "first_deaths": 2, "trades": 2 },
+        "ct": { "attempts": 3, "kills": 1, "first_deaths": 2, "trades": 1 }
+      },
+      "elo_before": 2003,
+      "elo_after": 2021,
+      "state": "tired"
+    },
+    {
+      "match_id": "1-sample-0004",
+      "started_at": "2026-01-11T14:00:00Z",
+      "finished_at": "2026-01-11T14:45:00Z",
+      "map": "de_dust2",
+      "side_start": "CT",
+      "score": "13:7",
+      "result": "win",
+      "kills": 19,
+      "deaths": 12,
+      "assists": 6,
+      "damage": 1560,
+      "rounds": 20,
+      "headshots": 9,
+      "multi_2k": 2,
+      "multi_3k": 0,
+      "multi_4k": 0,
+      "multi_5k": 0,
+      "entry": {
+        "t": { "attempts": 2, "kills": 1, "first_deaths": 1, "trades": 1 },
+        "ct": { "attempts": 6, "kills": 4, "first_deaths": 2, "trades": 2 }
+      },
+      "elo_before": 2021,
+      "elo_after": 2044,
+      "state": "focused"
+    }
+  ]
+}
